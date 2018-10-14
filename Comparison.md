@@ -1,4 +1,4 @@
-**Disclaimer:** olvlvl's proxy generator is only that effective because it's designed to generate proxies for [Symphony's dependency injection component](https://symfony.com/doc/current/components/dependency_injection.html), and cannot proxy services that don't have any interface, while [symfony/proxy-manager-bridge](https://github.com/symfony/proxy-manager-bridge) uses [ocramius/proxy-manager](https://github.com/Ocramius/ProxyManager/blob/master/composer.json), which is a complete solution to create proxies, and not only DIC ones.
+**Disclaimer:** olvlvl's proxy generator is only that effective because it's designed to generate proxies for [Symfony's dependency injection component](https://symfony.com/doc/current/components/dependency_injection.html), and cannot proxy services that don't have any interface, while [symfony/proxy-manager-bridge](https://github.com/symfony/proxy-manager-bridge) uses [ocramius/proxy-manager](https://github.com/Ocramius/ProxyManager/blob/master/composer.json), which is a complete solution to create proxies, and not only DIC ones.
 
 Please consider the following interface, its implementation, and some builder code:
 
@@ -84,7 +84,7 @@ This is what the dumped container looks like with olvlvl's proxy generator:
 }
 ```
 
-And this is what it looks like with Symphony's:
+And this is what it looks like with Symfony's:
 
 ```php
 <?php
